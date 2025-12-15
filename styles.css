@@ -1,2 +1,34 @@
 
 /* Your CSS Code here. */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+	margin-top:100px;
+}
+.calculator{
+box-shadow:10px 10px 40px;
+}
+.display{
+	width:270px;
+	height:70px;
+	border:none;
+}
+.buttons{
+	display:grid;
+	grid-template-columns:repeat(4, 1fr);
+	border:none;
+
+}
+button{
+	font-size:20px;
+	background:white;
+	padding:30px;
+	border:none;
+	border:1px solid #CECECe;
+}
+.equal{
+	background-color:#4765DA;
+	color:white;
+}
